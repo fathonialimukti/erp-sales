@@ -21,9 +21,9 @@
 - Speed: suite runs offline in < 10s
 
 **Steps:**
-- [ ] Step 1: Implement suite (import shared logic, no copy-paste of extractor/samples if avoidable; refactor script to export if that's cleaner)
-- [ ] Step 2: Run `bun run check-types` (apps/server scope) and fix typing
-- [ ] Step 3: Self-review (no `.js` extension misses, no network/DB/SMTP, deterministic — no LLM variance)
-- [ ] Step 4: Do NOT run the full test suite yourself — report readiness for `quality-engineer`
+- [x] Step 1: Implement suite (import shared logic, no copy-paste of extractor/samples if avoidable; refactor script to export if that's cleaner)
+- [x] Step 2: Run `bun run check-types` (apps/server scope) and fix typing
+- [x] Step 3: Self-review (no `.js` extension misses, no network/DB/SMTP, deterministic — no LLM variance)
+- [x] Step 4: Do NOT run the full test suite yourself — report readiness for `quality-engineer`
 
 **Report back (mandatory):** End with `## Produces` — exact test file path, thresholds asserted, any script exports added.
