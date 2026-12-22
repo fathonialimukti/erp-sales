@@ -34,7 +34,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build & push server  (erp-sales-server)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           target: runtime
@@ -42,7 +42,7 @@ jobs:
           tags: ${{ env.REGISTRY }}/${{ env.OWNER }}/erp-sales-server:${{ github.sha }}
 
       - name: Build & push client  (erp-sales-client)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           target: client
